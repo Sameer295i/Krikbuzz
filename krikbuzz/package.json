@@ -1,1 +1,7 @@
-{"name":"krikbuzz-live","version":"1.0.0","engines":{"node":">=22.13"},"scripts":{"start":"node server.js","test":"DB_PATH=:memory: ADMIN_EMAIL=a@k.in ADMIN_PASSWORD=adminpass node --test"},"dependencies":{"ws":"^8.18.0"}}
+{
+  "name": "krikbuzz-live",
+  "version": "1.0.0",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
